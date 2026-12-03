@@ -143,3 +143,16 @@ h1 { max-width: 720px; margin-bottom: 22px; font: 700 clamp(2.7rem, 6vw, 5rem)/1
   h1 { font-size: 2.55rem; }
   .card-bottom { font-size: .55rem; }
 }
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  padding: 12px 18px;
+  background: var(--brand);
+  color: var(--bg);
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: 16px;
+}

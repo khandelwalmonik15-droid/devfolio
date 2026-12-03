@@ -1,51 +1,41 @@
 # Monik Khandelwal — Developer Portfolio
 
-A responsive, single-page developer portfolio built with semantic HTML5 and CSS3. It showcases my introduction, selected projects, growing skills and contact links.
+A responsive personal developer portfolio built using HTML5 and CSS3. It showcases my introduction, projects, technical skills and contact information.
 
-## Run locally
+## Live Website
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
+https://khandelwalmonik15-droid.github.io/devfolio/
 
-No build tools or dependencies are required. Google Fonts are loaded from the web.
+## Repository
 
-## Live website
+https://github.com/khandelwalmonik15-droid/devfolio
 
-After enabling GitHub Pages, add your public URL here:
-
-**Live URL:** `https://YOUR-GITHUB-USERNAME.github.io/devfolio/`
-
-## Built with
+## Technologies Used
 
 - Semantic HTML5
-- CSS custom properties (variables)
-- Flexbox for the header and content rows
-- CSS Grid for the projects section
+- CSS3 and CSS variables
+- Flexbox
+- CSS Grid
 - Responsive media queries
+- GitHub Pages
 
-## Before publishing
+## Features
 
-- Replace `YOUR-EMAIL@example.com` with your email address.
-- Replace `YOUR-GITHUB-USERNAME` and the sample project repository URLs.
-- Replace the LinkedIn placeholder with your real profile URL.
-- Update the Live URL above after GitHub Pages is enabled.
+- Responsive single-page portfolio
+- Semantic header, navigation, main sections and footer
+- About Me section
+- Project cards using CSS Grid
+- Responsive layouts for mobile and desktop
+- Contact links
 
-## Deployment — GitHub Pages
+## Run Locally
 
-1. Push these files to a **public** GitHub repository named `devfolio`.
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch `main` and folder `/ (root)`, then click **Save**.
-5. Wait for the deployment to finish and open `https://YOUR-GITHUB-USERNAME.github.io/devfolio/`.
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Open index.html using Live Server.
 
-## Assignment Submission
+## Deployment
 
-This portfolio was developed as part of my frontend development learning journey.
+The website is hosted using GitHub Pages from the main branch and root directory.
 
-### Concepts demonstrated
-- Semantic HTML
-- CSS variables and typography
-- Flexbox and CSS Grid
-- Responsive web design
-- GitHub Pages deployment
+**Live URL:** https://khandelwalmonik15-droid.github.io/devfolio/
