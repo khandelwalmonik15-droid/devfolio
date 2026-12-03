@@ -38,3 +38,14 @@ After enabling GitHub Pages, add your public URL here:
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select branch `main` and folder `/ (root)`, then click **Save**.
 5. Wait for the deployment to finish and open `https://YOUR-GITHUB-USERNAME.github.io/devfolio/`.
+
+## Assignment Submission
+
+This portfolio was developed as part of my frontend development learning journey.
+
+### Concepts demonstrated
+- Semantic HTML
+- CSS variables and typography
+- Flexbox and CSS Grid
+- Responsive web design
+- GitHub Pages deployment
